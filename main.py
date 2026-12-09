@@ -4,7 +4,7 @@ import os
 import stat
 
 PLAN = (
-    "Hour 1: pick plumbers in one city. Agent lists 240 from Google Maps: "
+    "Hour 1: choose plumbers in one city. Agent lists 240 from Google Maps: "
     "4.5+ stars, 30+ reviews, no/broken mobile site; saves owner, phone, "
     "services, top reviews. It builds demo homepages for best 12: "
     "click-to-call, services, reviews, quote form to their email, free "
